@@ -1,4 +1,4 @@
-Respuesta grupal a las preguntas de la consigna:
+# Respuesta grupal a las preguntas de la consigna:
 
  Utilizar datos personales sin el consentimiento de los involucrados implica una violacion a la ley de protección de datos personales, más específicamente a la ley 25.326 y en este caso a los artículos 4º (calidad de los datos) y artículo 5º (consentimiento). Por otra parte, que el administrador no avise o no esté registrado en la Dirección Nacional de Protección de Datos Personales, implica un incumplimiento del Artº 21 (Registro de archivos de datos. Inscripción).
 
